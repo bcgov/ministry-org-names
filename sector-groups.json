@@ -4,15 +4,15 @@
       "name": "Natural Resource Sector",
       "ministries": [
         {
-          "name": "Agriculture and Food",
-          "acronym": "AF"
+          "name": "Agriculture",
+          "acronym": "AGRI"
         },
         {
-          "name": "Energy and Climate Solutions",
-          "acronym": "ECS"
+          "name": "Energy, Mines and Petroleum Resources",
+          "acronym": "EMPR"
         },
         {
-          "name": "Environment and Parks",
+          "name": "Environment",
           "acronym": "ENV"
         },
         {
@@ -20,16 +20,12 @@
           "acronym": "FOR"
         },
         {
-          "name": "Indigenous Relations & Reconciliation",
+          "name": "Indigenous Relations and Reconciliation",
           "acronym": "IRR"
         },
         {
-          "name": "Mining and Critical Minerals",
-          "acronym": "MCM"
-        },
-        {
-          "name": "Water, Land and Resource Stewardship",
-          "acronym": "WLRS"
+          "name": "Water, Land and Natural Resource Operations",
+          "acronym": "WLRO"
         }
       ]
     },
@@ -39,10 +35,6 @@
         {
           "name": "Attorney General",
           "acronym": "AG"
-        },
-        {
-          "name": "Emergency Management and Climate Readiness",
-          "acronym": "EMCR"
         },
         {
           "name": "Public Safety and Solicitor General",
@@ -58,8 +50,8 @@
           "acronym": "ECC"
         },
         {
-          "name": "Post-Secondary Education and Future Skills",
-          "acronym": "PSFS"
+          "name": "Post-Secondary Education and Labour",
+          "acronym": "PSEL"
         }
       ]
     },
@@ -76,24 +68,12 @@
       "name": "Economy Sector",
       "ministries": [
         {
-          "name": "Infrastructure",
-          "acronym": "INFR"
+          "name": "Economic Development and Tourism",
+          "acronym": "ECON"
         },
         {
-          "name": "Jobs, Economic Development and Innovation",
-          "acronym": "JEDI"
-        },
-        {
-          "name": "Labour",
-          "acronym": "LBR"
-        },
-        {
-          "name": "Tourism, Arts, Culture and Sport",
-          "acronym": "TACS"
-        },
-        {
-          "name": "Transportation and Transit",
-          "acronym": "TT"
+          "name": "Transportation and Infrastructure",
+          "acronym": "MOTI"
         }
       ]
     },
@@ -101,12 +81,12 @@
       "name": "Governance Sector",
       "ministries": [
         {
-          "name": "Finance",
-          "acronym": "FIN"
+          "name": "Citizens' Services and Technology",
+          "acronym": "CITZ"
         },
         {
-          "name": "Citizens' Services",
-          "acronym": "CITZ"
+          "name": "Finance",
+          "acronym": "FIN"
         }
       ]
     },
@@ -118,12 +98,12 @@
           "acronym": "CFD"
         },
         {
-          "name": "Housing and Municipal Affairs",
-          "acronym": "HOUS"
+          "name": "Local Government, Housing, Sport and Culture",
+          "acronym": "LOCL"
         },
         {
-          "name": "Social Development and Poverty Reduction",
-          "acronym": "SDPR"
+          "name": "Social Development",
+          "acronym": "SDEV"
         }
       ]
     }
