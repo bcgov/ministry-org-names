@@ -192,28 +192,44 @@
               "acronym": "PSA"
             },
             {
-              "name": "Compliance and Enforcement Collaborative",
+              "name": "Compliance & Enforcement Collaborative",
               "acronym": "CEC"
+            },
+            {
+              "name": "Connected Services BC",
+              "acronym": "CSBC"
             },
             {
               "name": "Corporate Information and Records Management Office",
               "acronym": "CIRMO"
             },
             {
+              "name": "Crown Agencies Secretariat",
+              "acronym": "CASEC"
+            },
+            {
               "name": "Crown Agencies and Board Resourcing Office",
               "acronym": "CABRO"
+            },
+            {
+              "name": "Government Chief Risk Office",
+              "acronym": "GCRO"
             },
             {
               "name": "Government Communications and Public Engagement",
               "acronym": "GCPE"
             },
             {
+              "name": "Government Security Office",
+              "acronym": "GSO"
+            },
+            {
               "name": "Intergovernmental Relations Secretariat",
               "acronym": "IGRS"
             },
             {
-              "name": "Office of the Chief Information Officer",
-              "acronym": "OCIO"
+              "name": "Francophone Affairs Program / Programme des affaires francophones",
+              "acronym": "FAP"
             },
             {
               "name": "Office of the Comptroller General",
