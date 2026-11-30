@@ -1,0 +1,56 @@
+{
+  "serviceLocations": [
+    {
+      "id": "service-bc-victoria",
+      "name": "Service BC - Victoria",
+      "officeType": "Service BC Centre",
+      "organization": {
+        "name": "Service BC",
+        "ministry": "Citizens' Services and Technology",
+        "acronym": "CITZ"
+      },
+      "address": {
+        "street": "",
+        "unit": "",
+        "city": "Victoria",
+        "province": "BC",
+        "country": "Canada"
+      },
+      "location": {
+        "latitude": null,
+        "longitude": null
+      },
+      "hours": {
+        "monday": {
+          "open": "09:00",
+          "close": "16:30"
+        },
+        "tuesday": {
+          "open": "09:00",
+          "close": "16:30"
+        },
+        "wednesday": {
+          "open": "09:00",
+          "close": "16:30"
+        },
+        "thursday": {
+          "open": "09:00",
+          "close": "16:30"
+        },
+        "friday": {
+          "open": "09:00",
+          "close": "16:30"
+        },
+        "saturday": null,
+        "sunday": null
+      },
+      "services": [
+        "BC Services Card",
+        "BCeID identity verification",
+        "Driver licensing",
+        "Provincial government payments"
+      ],
+      "lastVerified": "2026-11-30"
+    }
+  ]
+}

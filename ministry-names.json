@@ -1,17 +1,17 @@
 {
   "ministries": [
     {
-      "name": "Agriculture and Food",
-      "acronym": "AF",
+      "name": "Agriculture",
+      "acronym": "AGRI",
       "sector": "Natural Resource Sector"
     },
     {
-      "name": "Energy and Climate Solutions",
-      "acronym": "ECS",
+      "name": "Energy, Mines and Petroleum Resources",
+      "acronym": "EMPR",
       "sector": "Natural Resource Sector"
     },
     {
-      "name": "Environment and Parks",
+      "name": "Environment",
       "acronym": "ENV",
       "sector": "Natural Resource Sector"
     },
@@ -21,28 +21,18 @@
       "sector": "Natural Resource Sector"
     },
     {
-      "name": "Indigenous Relations & Reconciliation",
+      "name": "Indigenous Relations and Reconciliation",
       "acronym": "IRR",
       "sector": "Natural Resource Sector"
     },
     {
-      "name": "Mining and Critical Minerals",
-      "acronym": "MCM",
-      "sector": "Natural Resource Sector"
-    },
-    {
-      "name": "Water, Land and Resource Stewardship",
-      "acronym": "WLRS",
+      "name": "Water, Land and Natural Resource Operations",
+      "acronym": "WLRO",
       "sector": "Natural Resource Sector"
     },
     {
       "name": "Attorney General",
       "acronym": "AG",
-      "sector": "Justice and Safety Sector"
-    },
-    {
-      "name": "Emergency Management and Climate Readiness",
-      "acronym": "EMCR",
       "sector": "Justice and Safety Sector"
     },
     {
@@ -56,8 +46,8 @@
       "sector": "Education Sector"
     },
     {
-      "name": "Post-Secondary Education and Future Skills",
-      "acronym": "PSFS",
+      "name": "Post-Secondary Education and Labour",
+      "acronym": "PSEL",
       "sector": "Education Sector"
     },
     {
@@ -66,28 +56,13 @@
       "sector": "Health Sector"
     },
     {
-      "name": "Infrastructure",
-      "acronym": "INFR",
+      "name": "Economic Development and Tourism",
+      "acronym": "ECON",
       "sector": "Economy Sector"
     },
     {
-      "name": "Jobs and Economic Growth",
-      "acronym": "JEG",
-      "sector": "Economy Sector"
-    },
-    {
-      "name": "Labour",
-      "acronym": "LBR",
-      "sector": "Economy Sector"
-    },
-    {
-      "name": "Tourism, Arts, Culture and Sport",
-      "acronym": "TACS",
-      "sector": "Economy Sector"
-    },
-    {
-      "name": "Transportation and Transit",
-      "acronym": "TT",
+      "name": "Transportation and Infrastructure",
+      "acronym": "MOTI",
       "sector": "Economy Sector"
     },
     {
@@ -96,7 +71,7 @@
       "sector": "Governance Sector"
     },
     {
-      "name": "Citizens' Services",
+      "name": "Citizens' Services and Technology",
       "acronym": "CITZ",
       "sector": "Governance Sector"
     },
@@ -106,13 +81,13 @@
       "sector": "Social Sector"
     },
     {
-      "name": "Housing and Municipal Affairs",
-      "acronym": "HOUS",
+      "name": "Local Government, Housing, Sport and Culture",
+      "acronym": "LOCL",
       "sector": "Social Sector"
     },
     {
-      "name": "Social Development and Poverty Reduction",
-      "acronym": "SDPR",
+      "name": "Social Development",
+      "acronym": "SDEV",
       "sector": "Social Sector"
     }
   ]
